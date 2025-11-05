@@ -1,0 +1,231 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+
+.header {
+  min-height: 60vh;
+  width: 100%;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("images/bg2.jpg");
+  background-position: center;
+  background-size: cover;
+  position: relative;
+}
+
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+nav img {
+  width: 180px;
+}
+
+.nav-links {
+  flex: 1;
+  text-align: right;
+}
+
+.nav-links ul li {
+  list-style: none;
+  display: inline-block;
+  padding: 8px 12px;
+  position: relative;
+}
+
+.nav-links ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.nav-links ul li ::after {
+  content: '';
+  width: 0%;
+  height: 2px;
+  background: #f44336;
+  display: block;
+  margin: auto;
+  transition: 0.5s;
+
+}
+
+.nav-links ul li :hover::after {
+  width: 100%;
+}
+
+
+.nav-links ul li :hover.active {
+  color: green;
+}
+
+#active {
+    color: green;
+}
+
+.about-hero-text {
+  text-align: center;
+  margin-top: 80px;
+  color: white;
+}
+
+.about-hero-text h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.about-hero-text p {
+  font-size: 18px;
+  font-style: italic;
+}
+
+
+.about-content {
+  background-color: #f9f9f9;
+  padding: 50px 20px;
+}
+
+.about-content .container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.about-content h2 {
+  color: #2c3e50;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.about-content p {
+  margin-bottom: 20px;
+  font-size: 16px;
+  color: #555;
+}
+
+.about-content ul {
+  margin-left: 20px;
+}
+
+.about-content ul li {
+  list-style-type: disc;
+  margin-bottom: 10px;
+}
+
+.reviews-section {
+  background-color: #f5fff9;
+  padding: 80px 30px;
+  text-align: center;
+}
+
+.reviews-section h2 {
+  font-size: 36px;
+  color: #117a32;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.reviews-section h2::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background-color: #81d99d;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+.review-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.review-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 25px 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  text-align: left;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-8px);
+}
+
+.review-card .service-tag {
+  font-size: 13px;
+  font-weight: bold;
+  color: #117a32;
+  background-color: #e0f4e8;
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+.review-card p {
+  font-size: 15px;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.review-card .client-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.review-card .client-info img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #81d99d;
+}
+
+.review-card .client-name {
+  font-weight: bold;
+  color: #444;
+  font-size: 16px;
+}
+
+.review-card .stars {
+  margin-top: 5px;
+  color: #fbc02d;
+  font-size: 14px;
+}
+
+@media screen and (max-width: 768px) {
+  .reviews-section h2 {
+    font-size: 28px;
+  }
+
+  .review-card p {
+    font-size: 14px;
+  }
+}
+
+
+footer {
+  background-color: #184d46;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 14px;
+}
